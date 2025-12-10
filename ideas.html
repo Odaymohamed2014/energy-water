@@ -9,28 +9,33 @@
 </head>
 <body>
     <header>
-        <h1>شاركنا بارائك</h1>
-         <nav>
+        <h1 class="abovetitle" >شاركنا بارائك</h1>
+         <hr color="azure " width="50%">
+          <nav>
             <ul>
                 <li><a href="index.html">الرئيسية</a></li></li>
 
                  <li><a href=" energy_saving.html"> ترشيد استهلاك الطاقة</a></li>
+                 <li><a href="carbon.html">   البصمة الكربونية</a></li>
                 <li><a href="water_saving.html">ترشيد استهلاك الماء</a></li>
-                  <li><a href="ideas.html"> شاركنا بافكارك</a></li>
+         
+             <li><a href="Mineral_wealth.html">   الثروه المعدنيه ومصادر الطاقه  </a></li>   
+ <li><a href="map.html"> خريطه  الطاقه النظيفة </a></li>            
+          <li><a href="ideas.html"> شاركنا بافكارك</a></li>
              <li><a href="videos.html"> فيديوهات تعليميه   </a></li>
-                  <li><a href="Mineral_wealth.html">   الثوره المعدنيه ومصادر الطاقه  </a></li>   
- <li><a href="map.html"> خريطه  الطاقه النظيفة </a></li>            </ul>
-            </ul>
-
-        </nav>    </header>
+             </ul>
+        </nav>
+       </header>
 
     <section id="about">
         <h1> شاركنا رأيك للحفاظ على البيئة </h1>
 
+  <hr>  
+    <hr>
 <input id="name" placeholder="الاسم"><br>
 <input id="email" placeholder="الإيميل"><br>
 <input id="phone" placeholder="رقم التليفون"><br>
-<textarea id="opinion" placeholder="رأيك للحفاظ على البيئة"></textarea><br>
+<textarea id="opinion" placeholder="رأيك للحفاظ <hr color="azure " width="50%"> على البيئة"></textarea><br>
 <button onclick="send()">إرسال</button>
 
 <div id="messages"><h3> آراء المشاركين:</h3></div>
@@ -41,9 +46,11 @@
   import { getDatabase, ref, push, onValue } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-database.js";
 
 
+// For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
   apiKey: "AIzaSyCWUIXS9Ubl6YxwOPntc8Dg8vKJRSc2Uko",
   authDomain: "energy-95cbf.firebaseapp.com",
+  databaseURL: "https://energy-95cbf-default-rtdb.firebaseio.com",
   projectId: "energy-95cbf",
   storageBucket: "energy-95cbf.firebasestorage.app",
   messagingSenderId: "782643446847",
